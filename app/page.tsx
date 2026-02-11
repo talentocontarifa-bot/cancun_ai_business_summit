@@ -128,10 +128,15 @@ export default function Home() {
               </Button>
             </motion.div>
 
-            <motion.div variants={fadeInUp} className="mt-20">
-              <QuoteMarquee />
-            </motion.div>
+          </motion.div>
 
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 1, duration: 1 }}
+            className="mt-20 w-screen relative left-[calc(-50vw+50%)]"
+          >
+            <QuoteMarquee />
           </motion.div>
         </section>
 

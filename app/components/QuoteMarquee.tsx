@@ -40,7 +40,7 @@ export function QuoteMarquee() {
                     initial={{ x: 0 }}
                     animate={{ x: "-50%" }}
                     transition={{
-                        duration: 40,
+                        duration: 80,
                         repeat: Infinity,
                         ease: "linear",
                     }}
